@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="pv22014-ejercicio1b.css"?>
+<fichero>
+  <ficha id="1" fechaingreso="1/11/2012">
+    <nombre>Antonio</nombre>
+    <apellido>Barbero</apellido>
+    <direccion>Calle de Los Andes, 45</direccion>
+  </ficha>
+
+  <ficha id="2" fechaingreso="15/09/2025">
+    <nombre>Hector</nombre>
+    <apellido>Paredes</apellido>
+    <direccion>Col. Miramonte, Pasaje 3, #12</direccion>
+    <contacto>
+        <telefono tipo="movil"> 7123-4567</telefono>
+        <email>hector.paredes@gmail.com</email>
+      <website url="https://hector.dev"/>
+    </contacto>
+  </ficha>
+
+  <ficha id="3" fechaingreso="15/09/2025">
+    <nombre>Bianca</nombre>
+    <apellido>Ramírez</apellido>
+    <direccion>Res. Jardines del Volcán, Pol. B, Casa 8</direccion>
+
+    <contacto>
+        <telefono>7890-1234</telefono>
+        <email principal="si">bianca.ramirez@gmail.com</email>
+      <website url="https://bianca-ramirez.site"/>
+    </contacto>
+    <documentacion dui="01234567-8" isss="123456789" afp="AFP-45678901"/>
+  </ficha>
+</fichero>

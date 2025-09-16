@@ -1,0 +1,8 @@
+fichero {background-color:blue;}
+ficha {background-color:red; display:block;} nombre {color:white; display:inline;} apellido {color:yellow; display:inline;}
+direccion {color:yellow;font-size:1cm; display:none;}
+nombre {color:white; display:inline;} 
+apellido {color:rgb(255, 0, 255); display:inline;}
+email {color:yellow; display:block;}
+telefono {color:rgb(0, 153, 255); display:block;}
+direccion {color:black;font-size:1cm; display:block; font-size: 14px;}

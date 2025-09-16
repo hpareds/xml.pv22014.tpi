@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="pv22014-ejercicio2b.css"?>
+
+<pais nombre="El Salvador">
+  <monedas>
+    <moneda codigo="USD" tipo="oficial">Dólar estadounidense</moneda>
+    <moneda codigo="SVC" tipo="histórica">Colón salvadoreño</moneda>
+  </monedas>
+  <codigoTelefonico>+503</codigoTelefonico>
+  <idiomas>
+    <oficial codigo="es">Español</oficial>
+    <autoctono codigo="nawat">Náhuat (Pipil)</autoctono>
+  </idiomas>
+  <areaTerritorial>21041 km2</areaTerritorial>
+
+  <departamento id="1" nombre="San Salvador">
+    <cabecera>San Salvador</cabecera>
+    <habitantes>1,700,000</habitantes>
+    <altura>545 MSNM</altura>
+  </departamento>
+
+  <departamento id="2" nombre="La Libertad">
+    <cabecera>Santa Tecla</cabecera>
+    <habitantes>700,000</habitantes>
+    <altura>900 MSNM</altura>
+  </departamento>
+  
+    <departamento id="3" nombre="Santa Ana">
+    <cabecera>Santa Ana</cabecera>
+    <habitantes>625,000</habitantes>
+    <altura>1235 MSNM</altura>
+  </departamento>
+</pais>

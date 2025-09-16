@@ -1,0 +1,21 @@
+{
+  "fichero": {
+    "ficha": [
+      {
+        "nombre": "Antonio",
+        "apellido": "Barbero",
+        "direccion": "Calle de Los Andes, 45"
+      },
+      {
+        "nombre": "Hector",
+        "apellido": "Paredes",
+        "direccion": "Col. Miramonte, Pasaje 3, #12",
+        "contacto": {
+          "telefono": "7123-4567",
+          "email": "hector.paredes@gmail.com",
+          "website": ""
+        }
+      }
+    ]
+  }
+}

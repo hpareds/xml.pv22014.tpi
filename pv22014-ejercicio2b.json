@@ -1,0 +1,33 @@
+{
+  "pais": {
+    "monedas": {
+      "moneda": [
+        "Dólar estadounidense",
+        "Colón salvadoreño"
+      ]
+    },
+    "codigoTelefonico": 503,
+    "idiomas": {
+      "oficial": "Español",
+      "autoctono": "Náhuat (Pipil)"
+    },
+    "areaTerritorial": "21041 km2",
+    "departamento": [
+      {
+        "cabecera": "San Salvador",
+        "habitantes": "1,700,000",
+        "altura": "545 MSNM"
+      },
+      {
+        "cabecera": "Santa Tecla",
+        "habitantes": "700,000",
+        "altura": "900 MSNM"
+      },
+      {
+        "cabecera": "Santa Ana",
+        "habitantes": "625,000",
+        "altura": "1235 MSNM"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+pais { background-color: rgb(16, 94, 158); color: white; display: block; padding: 4px; }
+
+monedas, codigoTelefonico, idiomas, areaTerritorial, departamento {
+  display: block; background: purple; margin: 6px 0; padding: 4px;}
+
+moneda { display: block; color: yellow; }
+
+codigoTelefonico { color: orange; }
+areaTerritorial { color: cyan; }
+
+idiomas > oficial   { display: block; color: white; }
+idiomas > autoctono { display: block; color: red;   }
+
+departamento > cabecera   { display: block; color: white; }
+departamento > habitantes { display: block; color: yellow; }
+departamento > altura     { display: block; color: orange; }
+
+departamento{ content: attr(nombre); display: block; color: rgb(128, 128, 128); }
